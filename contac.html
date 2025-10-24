@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>High School Contact Page</title>
+</head>
+<body>
+  <header>
+    <h1>Contact Us - Govt High School</h1>
+    <p>If you have questions about admissions, fees, or school activities, please contact us using the form below.</p>
+  </header>
+  <main>
+    <section>
+      <h2>Send a message</h2>
+      <form action="mailto:school@example.com" method="post" enctype="text/plain">
+        <label for="name">Full name</label><br />
+        <input type="text" id="name" name="Name" placeholder="Your full name" required /><br /><br />
+
+        <label for="email">Email address</label><br />
+        <input type="email" id="email" name="Email" placeholder="you@example.com" required /><br /><br />
+
+        <label for="phone">Phone (optional)</label><br />
+        <input type="tel" id="phone" name="Phone" placeholder="+92 3xx-xxxxxxx" /><br /><br />
+
+        <label for="subject">Subject</label><br />
+        <input type="text" id="subject" name="Subject" placeholder="Short subject" required /><br /><br />
+
+        <label for="message">Message</label><br />
+        <textarea id="message" name="Message" rows="6" placeholder="Type your message here..." required></textarea><br /><br />
+
+        <input type="submit" value="Send Message" />
+        <input type="reset" value="Clear" />
+      </form>
+    </section>
+
+    <hr />
+
+    <section>
+      <h2>School contact details</h2>
+      <p><strong>Address:</strong> 50 TDA Bhakkar, IL High School</p>
+      <p><strong>Email:</strong> school@example.com</p>
+      <p><strong>Phone:</strong> +92-300-0000000</p>
+      <p><strong>Office hours:</strong> Mon–Fri, 9:00 AM – 3:00 PM</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> IL High School. All rights reserved.</p>
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </footer>
+</body>
+</html>
